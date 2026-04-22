@@ -1,0 +1,94 @@
+{
+  "menu": [
+    {
+      "url": "/",
+      "name": "Home",
+      "icon": "menu-icon icon-base ri ri-home-smile-line",
+      "slug": "pages-home"
+    },
+    {
+      "url": "/semester",
+      "icon": "menu-icon icon-base ri ri-menu-line",
+      "name": "Data Semester",
+      "slug": "page.semester",
+      "roles": "Admin"
+    },
+    {
+      "url": "/master/mapel",
+      "icon": "menu-icon icon-base ri ri-gear-line",
+      "name": "Mapel",
+      "slug": "master.mapel.index",
+      "roles": "Admin"
+    },
+    {
+      "url": "/page-sekolah",
+      "icon": "menu-icon icon-base ri ri-school-line",
+      "name": "Data Sekolah",
+      "slug": "page.sekolah",
+      "roles": "Admin"
+    },
+    {
+      "url": "/ptk",
+      "icon": "menu-icon icon-base ri ri-group-line",
+      "name": "Data Ptk",
+      "slug": "page.ptk",
+      "roles": [
+        "Admin",
+        "Operator Sekolah"
+      ]
+    },
+    {
+      "url": "/rombel",
+      "icon": "menu-icon icon-base ri ri-group-line",
+      "name": "Rombel",
+      "slug": "page.rombel",
+      "roles": [
+        "Admin",
+        "Operator Sekolah"
+      ]
+    },
+    {
+      "url": "/siswa",
+      "icon": "menu-icon icon-base ri ri-group-line",
+      "name": "Siswa",
+      "slug": "page.siswa",
+      "roles": [
+        "Operator Sekolah",
+        "Admin"
+      ]
+    },
+    {
+      "menuHeader": "Wali Kelas",
+      "roles": [
+        "Guru Kelas"
+      ]
+    },
+    {
+      "menuHeader": "Example"
+    },
+    {
+      "url": "laravel/user-management",
+      "icon": "menu-icon icon-base ri ri-database-2-line",
+      "name": "User Management",
+      "slug": "laravel-example-user-management"
+    },
+    {
+      "url": "/aset-sekolah",
+      "icon": "menu-icon icon-base ri ri-image-2-line",
+      "name": "Aset Sekolah",
+      "slug": "page.aset-sekolah",
+      "roles": [
+        "Operator Sekolah"
+      ]
+    },
+    {
+      "url": "/skhu",
+      "icon": "menu-icon icon-base ri ri-file-text-line",
+      "name": "SKHU",
+      "slug": "page.skhu",
+      "roles": [
+        "Operator Sekolah"
+      ]
+    }
+  ]
+}
